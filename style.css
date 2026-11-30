@@ -468,8 +468,8 @@ button { font: inherit; background: none; border: 0; cursor: pointer; color: inh
 .ev-voice cite { display: block; margin-top: calc(24 * var(--s)); color: #ca991e; font-style: italic; font-weight: 500; font-size: calc(17 * var(--s)); line-height: calc(26 * var(--s)); }
 .ev-pains { --bh: 560; }
 .ev-pains > img { width: 100%; height: 100%; object-fit: cover; }
-.ev-pains .dim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(23, 47, 82, .15) 0%, rgba(23, 47, 82, .55) 100%); }
-.ev-pains .items { position: absolute; left: calc(50 * var(--s)); right: calc(50 * var(--s)); bottom: calc(50 * var(--s)); display: grid; grid-template-columns: repeat(4, 1fr); gap: calc(20 * var(--s)); }
+.ev-pains .dim { display: none; }
+.ev-pains .items { position: absolute; left: calc(50 * var(--s)); right: calc(50 * var(--s)); top: 50%; transform: translateY(-50%); display: grid; grid-template-columns: repeat(4, 1fr); gap: calc(20 * var(--s)); }
 .ev-pain {
   background: rgba(255, 255, 255, .12); border: 1px solid rgba(255, 255, 255, .22); border-radius: 10px;
   backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
@@ -628,3 +628,21 @@ button { font: inherit; background: none; border: 0; cursor: pointer; color: inh
 .menu a.link { padding: calc(4 * var(--s)) calc(14 * var(--s)); margin: 0 calc(-14 * var(--s)); border: 1px solid transparent; border-radius: 50px; transition: color .2s, border-color .2s; }
 .menu a.link::after { display: none; }
 .menu a.link:not(.active):hover { color: #4441fc; border-color: #4441fc; }
+
+/* Evernest challenge photo: uniform navy gradient over the clean photo */
+.ev-pains .dim { display: block; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(23, 47, 82, .15), rgba(23, 47, 82, .55)); }
+.ev-pains .items { z-index: 1; }
+
+/* Evernest persona: name centered, pain points from the top, nothing cut */
+.ev-persona { height: auto; min-height: calc(420 * var(--s)); align-items: start; }
+.ev-persona .who { align-self: center; }
+.ev-persona h4 { margin-top: 0; }
+
+/* Evernest HMW: light card, blue type (Figma) */
+.ev-hmw { background: #eef3fa; }
+.ev-hmw .ask, .ev-hmw .q, .ev-hmw .q .gold { color: #6091d2; }
+.ev-hmw .corner img { filter: none; }
+
+/* Result labels highlighted in lime */
+.impact-stats .lbl { width: fit-content; background: #c4ff24; padding: calc(2 * var(--s)) calc(8 * var(--s)); border-radius: 2px; }
+.impact-stats .more .lbl { color: #676777; }
