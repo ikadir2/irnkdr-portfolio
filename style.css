@@ -611,3 +611,7 @@ button { font: inherit; background: none; border: 0; cursor: pointer; color: inh
 .overview .summary .impact { color: var(--blue); }
 .overview .summary .impact b { font-weight: 600; }
 .fig.flat { border-radius: 0; }
+/* Savey card in "Other works": new award badges, placed in card coordinates (Figma 14,221) */
+.work-card .tp-savey .awards { display: none; }
+.work-card .card-awards { position: absolute; left: calc(14 * var(--s)); top: calc(221 * var(--s)); display: flex; gap: calc(8 * var(--s)); z-index: 2; }
+.work-card .card-awards img { display: block; height: calc(49 * var(--s)); width: auto; border-radius: calc(2 * var(--s)); }
