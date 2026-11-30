@@ -646,3 +646,8 @@ button { font: inherit; background: none; border: 0; cursor: pointer; color: inh
 /* Result labels highlighted in lime */
 .impact-stats .lbl { width: fit-content; background: #c4ff24; padding: calc(2 * var(--s)) calc(8 * var(--s)); border-radius: 2px; }
 .impact-stats .more .lbl { color: #676777; }
+
+/* "Heard in testing" label and big words in grey #8b8baa */
+.impact-stats .main .lbl, .impact-stats .main .w { color: #8b8baa; }
+/* Savey overview: first paragraph same grey as the rest */
+.overview .summary .lead { color: #676777; }
