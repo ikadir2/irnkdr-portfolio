@@ -120,12 +120,12 @@ button { font: inherit; background: none; border: 0; cursor: pointer; color: inh
   background: linear-gradient(var(--lime), var(--lime)) no-repeat;
   background-size: 0% calc(30 * var(--s)); background-position: 0 55%;
   padding-inline: calc(2 * var(--s));
-  animation: highlight 1s .9s var(--ease) forwards;
+  animation: highlight .9s 1.3s var(--ease) forwards;
 }
-.statement .bar { position: absolute; width: calc(8 * var(--s)); transform: scaleY(-1); opacity: 0; animation: fade .4s 1.6s forwards; }
+.statement .bar { position: absolute; width: calc(8 * var(--s)); transform: scaleY(-1); opacity: 0; animation: fade .4s .9s forwards; }
 .statement .bar img { width: 100%; height: 100%; }
 .statement .bar.l { left: calc(-3 * var(--s)); top: calc(-6 * var(--s)); height: calc(37 * var(--s)); }
-.statement .bar.r { right: calc(-4 * var(--s)); top: calc(1 * var(--s)); height: calc(38 * var(--s)); }
+.statement .bar.r { right: calc(-4 * var(--s)); top: calc(1 * var(--s)); height: calc(38 * var(--s)); animation-delay: 2.1s; }
 
 .round-btn { width: calc(90 * var(--s)); height: calc(90 * var(--s)); flex-shrink: 0; border-radius: 50%; transition: transform .5s var(--ease); }
 .round-btn img { width: 100%; height: 100%; }
@@ -204,13 +204,13 @@ button { font: inherit; background: none; border: 0; cursor: pointer; color: inh
 .footer .upper { display: flex; flex-direction: column; gap: calc(80 * var(--s)); }
 .closing { display: flex; flex-direction: column; gap: calc(30 * var(--s)); }
 
-.principle { position: relative; width: calc(364 * var(--s)); height: calc(76 * var(--s)); }
-.principle .box { position: absolute; left: calc(4 * var(--s)); top: calc(8 * var(--s)); width: calc(356 * var(--s)); height: calc(60 * var(--s)); background: var(--blue-deep); }
-.principle .label { white-space: nowrap; position: absolute; left: calc(12 * var(--s)); top: calc(16 * var(--s)); width: calc(340 * var(--s)); height: calc(45 * var(--s)); text-align: center; font-size: calc(35 * var(--s)); line-height: calc(45 * var(--s)); letter-spacing: calc(1.05 * var(--s)); }
+.principle { position: relative; width: calc(271 * var(--s)); height: calc(76 * var(--s)); }
+.principle .box { position: absolute; left: calc(4 * var(--s)); top: calc(8 * var(--s)); width: calc(263 * var(--s)); height: calc(60 * var(--s)); background: var(--blue-deep); }
+.principle .label { white-space: nowrap; position: absolute; left: calc(12 * var(--s)); top: calc(16 * var(--s)); width: calc(246 * var(--s)); height: calc(45 * var(--s)); text-align: center; font-size: calc(25 * var(--s)); line-height: calc(45 * var(--s)); letter-spacing: calc(.75 * var(--s)); }
 .principle .bar { position: absolute; width: calc(8 * var(--s)); height: calc(68 * var(--s)); }
 .principle .bar img { width: 100%; height: 100%; }
 .principle .bar.l { left: 0; top: 0; transform: scaleY(-1); }
-.principle .bar.r { left: calc(356 * var(--s)); top: calc(8 * var(--s)); }
+.principle .bar.r { left: calc(263 * var(--s)); top: calc(8 * var(--s)); }
 
 .big { color: var(--lime); font-weight: 600; font-size: calc(75 * var(--s)); line-height: calc(85 * var(--s)); letter-spacing: calc(2.25 * var(--s)); max-width: calc(1200 * var(--s)); }
 .sub { font-size: calc(35 * var(--s)); line-height: calc(45 * var(--s)); letter-spacing: calc(1.05 * var(--s)); }
