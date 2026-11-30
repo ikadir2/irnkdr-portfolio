@@ -651,3 +651,8 @@ button { font: inherit; background: none; border: 0; cursor: pointer; color: inh
 .impact-stats .main .lbl, .impact-stats .main .w { color: #8b8baa; }
 /* Savey overview: first paragraph same grey as the rest */
 .overview .summary .lead { color: #676777; }
+
+/* La Casa Mia mission: gold label, cream text (Figma) */
+.lcm-mission .ask { color: #dfab3a; }
+.lcm-mission .q { color: #f5efe0; }
+.cs-text p b { font-weight: 600; color: var(--ink-d, #3d3d4d); }
