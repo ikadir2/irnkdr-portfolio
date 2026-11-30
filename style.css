@@ -615,3 +615,16 @@ button { font: inherit; background: none; border: 0; cursor: pointer; color: inh
 .work-card .tp-savey .awards { display: none; }
 .work-card .card-awards { position: absolute; left: calc(14 * var(--s)); top: calc(221 * var(--s)); display: flex; gap: calc(8 * var(--s)); z-index: 2; }
 .work-card .card-awards img { display: block; height: calc(49 * var(--s)); width: auto; border-radius: calc(2 * var(--s)); }
+
+/* Case-study section index: selected section in brand blue */
+.cs-index a.on { color: #4441fc; }
+
+/* Footer Email / Linkedin: no underline, lime text on hover */
+.legal-row a { transition: color .2s; }
+.legal-row a::after { display: none; }
+.legal-row a:hover { color: #c4ff24; }
+
+/* Top nav Work / About: outlined pill on hover (active link stays as is) */
+.menu a.link { padding: calc(4 * var(--s)) calc(14 * var(--s)); margin: 0 calc(-14 * var(--s)); border: 1px solid transparent; border-radius: 50px; transition: color .2s, border-color .2s; }
+.menu a.link::after { display: none; }
+.menu a.link:not(.active):hover { color: #4441fc; border-color: #4441fc; }
