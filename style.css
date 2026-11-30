@@ -610,3 +610,4 @@ button { font: inherit; background: none; border: 0; cursor: pointer; color: inh
 .overview .summary .lead { color: #3d3d4d; }
 .overview .summary .impact { color: var(--blue); }
 .overview .summary .impact b { font-weight: 600; }
+.fig.flat { border-radius: 0; }
