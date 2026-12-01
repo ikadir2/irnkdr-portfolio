@@ -674,3 +674,6 @@ button { font: inherit; background: none; border: 0; cursor: pointer; color: inh
 
 /* Both Result labels the same grey */
 .impact-stats .main .lbl, .impact-stats .more .lbl { color: #8b8baa; }
+
+/* Result stat words and labels in #676777 */
+.impact-stats .main .lbl, .impact-stats .more .lbl, .impact-stats .main .w, .impact-stats .more .w { color: #676777; }
