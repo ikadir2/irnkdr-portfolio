@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nomo — Irene Kadir</title>
+  <meta name="description" content="Nomo: a bill app that keeps normal bills quiet and flags only the ones that need a look. Case study by Irene Kadir.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:ital,wght@0,400;0,500;0,600;0,700;0,900;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="nm e2 ink">
+
+  <header class="nav" id="top">
+    <div class="wrap">
+      <a href="index.html" class="logo" aria-label="Irene Kadir, home">
+        <span class="corner tl"><img src="assets/logo-corner-tl-ink.svg" alt=""></span>
+        <span class="corner br"><img src="assets/logo-corner-br-ink.svg" alt=""></span>
+        <span class="ik">ik</span>
+      </a>
+      <nav class="menu" aria-label="Main">
+        <a href="index.html" class="link active" aria-current="page">Work</a>
+        <a href="about.html" class="link">About</a>
+        <a href="mailto:irene.kadir@gmail.com" class="pill-btn">
+          <span class="mail"><img src="assets/mail-ink.svg" alt=""></span>Drop Me a Line
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap e2-layout">
+      <nav class="e2-index" aria-label="Case study sections"><a href="#overview"><span class="dot"></span>Overview</a><a href="#problem"><span class="dot"></span>Problem</a><a href="#insights"><span class="dot"></span>Insights</a><a href="#challenge"><span class="dot"></span>Challenge</a><a href="#solution"><span class="dot"></span>Solution</a><a href="#result"><span class="dot"></span>Result</a><a href="#reflection"><span class="dot"></span>Reflection</a><a href="#next"><span class="dot"></span>What’s next</a></nav>
+
+      <div class="e2-content">
+
+        <section class="e2-sec" id="overview">
+          <div class="e2-title reveal"><p class="kicker">Nomo</p><h1>Notice only meaningful outliers</h1></div>
+          <figure class="e2-fig reveal"><img src="assets/nm2/hero.jpg" alt="Woman checking her bills on her phone, with the Nomo All Bills screen showing one unusual and three usual bills"></figure>
+          <div class="e2-overview reveal">
+            <div class="e2-text"><p>NOMO, short for Notice Only Meaningful Outliers, is a bill app that keeps normal bills quiet and flags only the ones that need a look. People wanted to check less but not give up control, so I designed around that. In testing, all five participants went to the flagged bill first, and four of five paid their regular bills with one tap instead of checking each one.</p>
+            <p class="impact">NOMO reduced unnecessary checking by letting users focus on bills that needed attention, making them feel more in control. It also saved time compared to their usual manual payment routine, without taking away their final say.</p></div>
+            <dl class="e2-meta"><div><dt>Role</dt><dd>Product designer</dd></div><div><dt>Platform</dt><dd>Mobile app</dd></div><div><dt>Year</dt><dd>2026</dd></div></dl>
+          </div>
+        </section>
+
+        <section class="e2-sec" id="problem">
+          <div class="e2-head reveal"><div class="e2-label"><span class="bg"></span><span class="txt">Problem</span><span class="bar l"><img src="assets/label-bar.svg" alt=""></span><span class="bar r"><img src="assets/label-bar.svg" alt=""></span></div><div class="e2-text"><h2>It’s just paying a bill</h2><p>Paying bills seemed simple: receive a bill, pay it, and save the receipt. Then I watched people do it. Behind every bill were small decisions: checking the amount and due date, choosing how to pay, and making sure it went through. I wanted to understand how people manage multiple bills, deal with unexpected charges, and decide which ones to automate.</p></div></div>
+          <figure class="e2-fig reveal"><img src="assets/nm2/journey.jpg" alt="Current journey map: receiving bills, reviewing statement, decision, post payment" loading="lazy"></figure>
+        </section>
+
+        <section class="e2-sec" id="insights">
+          <div class="e2-head reveal"><div class="e2-label"><span class="bg"></span><span class="txt">Insights</span><span class="bar l"><img src="assets/label-bar.svg" alt=""></span><span class="bar r"><img src="assets/label-bar.svg" alt=""></span></div><div class="e2-text"><h2>“I can’t trust autopay...”</h2><p>I interviewed with people from different backgrounds, including business owners, engineers, and retirees. Most still tracked bills manually using notebooks, reminders, and screenshots. Surprise charges and missed payments were common concerns.</p></div></div>
+          <figure class="e2-fig reveal"><img src="assets/nm2/quotes.jpg" alt="Interview quotes about not trusting autopay. They wanted less to manage, but still wanted control over their money." loading="lazy"></figure>
+        </section>
+
+        <section class="e2-sec">
+          <div class="e2-head reveal"><div class="e2-text"><h2>Control, without the checking</h2><p>I turned the interviews into one problem statement, and the problem statement into one question.</p></div></div>
+          <figure class="e2-fig reveal"><img src="assets/nm2/ps.jpg" alt="Problem statement: when managing bills across many accounts and payment cycles, people want to decide exactly when and how each bill gets paid, so they stay in control and don’t feel anxious about losing track." loading="lazy"></figure>
+          <figure class="e2-fig reveal"><img src="assets/nm2/hmw.jpg" alt="So, I asked: How might we help someone manage pending bills with less checking effort, while keeping them confident they’re in control?" loading="lazy"></figure>
+        </section>
+
+        <section class="e2-sec">
+          <div class="e2-head reveal"><div class="e2-text"><h2>People already know what’s normal</h2><p>Out of many ideas, one stood out. Participants already compare each bill to what they usually pay, and they notice when something is off. So instead of asking them to trust full automation, I chose a middle ground: set your usual range and get warned when a bill falls outside it. Less routine checking, but the person decides what happens next.</p></div></div>
+          <figure class="e2-fig reveal"><img src="assets/nm2/ideas.jpg" alt="Six explored ideas, with the chosen one: set your usual bill range and get warned when a bill is unusual" loading="lazy"></figure>
+          <div class="e2-text nm-why reveal"><p class="lead">Why this route?</p>
+            <ul class="e2-list bullets">
+              <li>People want less checking, but still want final control.</li>
+              <li>Participants already recognize when bills look unusual or unexpected.</li>
+              <li>The direction builds on this existing behavior rather than asking people to trust full automation.</li>
+              <li>Warnings create a middle ground: less routine checking, with the person deciding what happens next.</li>
+            </ul></div>
+        </section>
+
+        <section class="e2-sec">
+          <div class="e2-head reveal"><div class="e2-text"><h2>The bet: quiet means fine</h2><p>I named the riskiest assumption in the concept: when a bill is within a person’s range and not flagged, most people will pay it or leave it without opening it. If a quiet bill reads as “ignored,” the whole idea fails. <b class='nm-em'>So I built a one-screen prototype and set success and failure thresholds before testing.</b></p></div></div>
+          <div class="e2-pillset reveal"><ol class="e2-pills"><li class="pill">Spot the unusual bills</li><li class="arr" aria-hidden="true">→</li><li class="pill">Understand it</li><li class="arr" aria-hidden="true">→</li><li class="pill">Decision</li></ol></div>
+          <figure class="e2-fig reveal"><img src="assets/nm2/bet.jpg" alt="One-screen prototype: an unusual water bill outside the usual range, and usual bills within range" loading="lazy"></figure>
+        </section>
+
+        <section class="e2-sec" id="challenge">
+          <div class="e2-head reveal"><div class="e2-label"><span class="bg"></span><span class="txt">Challenge</span><span class="bar l"><img src="assets/label-bar.svg" alt=""></span><span class="bar r"><img src="assets/label-bar.svg" alt=""></span></div><div class="e2-text"><h2>Do quiet bills stay quiet?</h2><p>This was the real test. Participants were shown a month of bills on the 22nd, with realistic amounts based on their own expenses, and asked to take care of anything that needed attention.</p></div></div>
+          <figure class="e2-fig reveal"><img src="assets/nm2/tester.jpg" alt="Tester journey: checked the unusual bill first, opened one usual bill, paid all usual bills with one button, then came back to the water bill, contacted the city water and paid it" loading="lazy"></figure>
+          <div class="e2-text reveal"><p>The quiet bills created relief. The idea held, but the screen wasn’t clear enough yet.</p></div>
+        </section>
+
+        <section class="e2-sec">
+          <div class="e2-head reveal"><div class="e2-text"><h2>Passed, with no room to spare</h2><p>The idea worked. The screen still got in its way: “Above your usual range” confused people, due dates on quiet bills were small and easy to miss, the bulk-pay button didn’t say what it would pay, and urgency leaned on red alone.</p></div></div>
+          <figure class="e2-fig reveal"><img src="assets/nm2/stats.jpg" alt="83% opened the flagged water bill first. 100% said an unusually high bill should be checked before paying. 67% paid the usual bills together with the bulk-pay button. 33% opened a quiet bill anyway." loading="lazy"></figure>
+        </section>
+
+        <section class="e2-sec">
+          <div class="e2-head reveal"><div class="e2-text"><h2>Round two: three tests, one order</h2><p>The direction stays, but the order is clearer. Trust is the big question in a financial app, so I included returning and new users. I brought back users who had previously opened most bills to see if the new flow changed their behavior, while new users helped test whether NOMO could earn trust from the start. I also added one synthetic AI test to explore what else might surface.</p></div></div>
+          <div class="nm-tests reveal">
+            <div class="card"><span class="num">1</span><h3>Do existing tools already warn?</h3><p>Participants open their own bank and provider apps. Can they find or set an alert for an unusually high bill?</p></div>
+            <div class="card"><span class="num">2</span><h3>Will people set their own ranges?</h3><p>Success means most people accept or edit the suggested ranges and finish in under five minutes, without help.</p></div>
+            <div class="card"><span class="num">3</span><h3>Do quiet bills earn trust?</h3><p>On the new overview, success means only a few people open a quiet bill before paying.</p></div>
+          </div>
+        </section>
+
+        <section class="e2-sec" id="solution">
+          <div class="e2-head reveal"><div class="e2-label"><span class="bg"></span><span class="txt">Solution</span><span class="bar l"><img src="assets/label-bar.svg" alt=""></span><span class="bar r"><img src="assets/label-bar.svg" alt=""></span></div><div class="e2-text"><h2>Connect, then confirm what’s normal</h2><p>People connect only the providers they choose. The app suggests a usual range from each bill’s last six payments, and they accept it, edit it, or skip it. In round one, I handed people their ranges. Now the range is theirs.</p></div></div>
+          <figure class="e2-fig reveal"><img src="assets/nm2/connect.jpg" alt="Connect your providers, your usual ranges, and edit range screens" loading="lazy"></figure>
+        </section>
+
+        <section class="e2-sec">
+          <div class="e2-head reveal"><div class="e2-text"><h2>Separating quiet from urgent</h2><p>The new main screen splits unusual and usual bills into their own counts. Every quiet bill shows its due date and its usual range, so a glance is enough. The pay button says exactly what it pays, and urgency comes from words and layout, not just red.</p></div></div>
+          <figure class="e2-fig reveal"><img src="assets/nm2/sep1.jpg" alt="Overview and All Bills screens" loading="lazy"></figure>
+          <figure class="e2-fig reveal"><img src="assets/nm2/sep2.jpg" alt="Water bill detail and bill statement screens" loading="lazy"></figure>
+          <figure class="e2-fig reveal"><img src="assets/nm2/sep3.jpg" alt="Usual bill detail and Pay all bills screens" loading="lazy"></figure>
+        </section>
+
+        <section class="e2-sec" id="result">
+          <div class="e2-head reveal"><div class="e2-label"><span class="bg"></span><span class="txt">Result</span><span class="bar l"><img src="assets/label-bar.svg" alt=""></span><span class="bar r"><img src="assets/label-bar.svg" alt=""></span></div><div class="e2-text"><h2>The problem is real, and the idea works</h2><p>In the first testing, no one had an easy way to spot bills that were higher than usual. One participant had the feature through her credit union but had forgotten it was even on. The need was clear: alerts should be easy to find and use.</p></div></div>
+          <div class="e2-text reveal"><p>Users had no easy way to spot unusually high bills. During testing, everyone checked the flagged bill first, while most paid regular bills with one tap. This shifted the bigger question from whether people trust NOMO to spot unusual bills to whether they trust it to handle their money. That shaped the next improvements.</p></div>
+          <figure class="e2-fig reveal"><img src="assets/nm2/result.jpg" alt="“As a first-time user, NOMO saved me a lot of time. I used to spend 30 minutes checking regular bills and another 20–30 minutes reviewing unusual ones. With NOMO, checking regular bills takes just 5–10 minutes. I also like that I can set my own spending ranges, so I still feel in control and can trust the app to flag what matters.” – Elvin, who previously tracked bills using a notebook and multiple apps" loading="lazy"></figure>
+          <div class="e2-changed nm reveal">
+            <h2>What’s changed</h2>
+            <p class="sub">Heard in testing</p>
+            <div class="e2-stats heard"><div class="card"><p class="w">Faster</p><p class="t">Checking regular bills went from about 30 minutes to 5–10 minutes</p></div><div class="card"><p class="w">In control</p><p class="t">Setting their own ranges let testers trust the app to flag what matters, while keeping the final say</p></div></div>
+            <p class="sub">Also noticed</p>
+            <div class="e2-stats heard noticed2"><div class="card"><p class="w">Focused</p><p class="t">Everyone went to the flagged bill first, so attention went where it was needed</p></div><div class="card"><p class="w">One tap</p><p class="t">Most paid their regular bills together instead of checking each one</p></div></div>
+          </div>
+        </section>
+
+        <section class="e2-sec" id="reflection">
+          <div class="e2-head reveal"><div class="e2-label"><span class="bg"></span><span class="txt">Reflection</span><span class="bar l"><img src="assets/label-bar.svg" alt=""></span><span class="bar r"><img src="assets/label-bar.svg" alt=""></span></div><div class="e2-text"><h2>What Nomo taught me</h2>
+            <p>Trust is built where the money moves:</p>
+            <ul class="e2-list bullets">
+              <li><b>Checking isn't always distrust.</b> Opening a bill to confirm the app got it right is part of learning to trust it.</li>
+              <li><b>Trust lives in the payment moment.</b> Detection worked. Confusion started at connecting accounts and paying.</li>
+              <li><b>Design for how people actually pay.</b> People think in credit cards and monthly changes, not just providers.</li>
+              <li><b>Test the riskiest bet first.</b> Testing in order saved me from building on a shaky base.</li>
+            </ul></div></div>
+        </section>
+
+        <section class="e2-sec last" id="next">
+          <div class="e2-head reveal"><div class="e2-label"><span class="bg"></span><span class="txt">What’s Next</span><span class="bar l"><img src="assets/label-bar.svg" alt=""></span><span class="bar r"><img src="assets/label-bar.svg" alt=""></span></div><div class="e2-text"><h2>Future improvement</h2>
+            <ol class="e2-list">
+              <li><b>Credit cards as the parents.</b> Show each card first, with its bills nested under it.</li>
+              <li><b>Budgeting.</b> Add budgeting alongside bill checking.</li>
+              <li><b>Apple Wallet and Apple Pay.</b> Bring bill checking and budgeting ideas into where people already pay.</li>
+            </ol></div></div>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer cs-foot" id="contact">
+    <div class="wrap">
+      <div class="others reveal">
+        <h3>Other Works</h3>
+        <div class="work-cards"><a href="evernest.html" class="work-card e2-card"><span class="cbox"><span class="zoom"><img src="assets/nm2/card-evernest.jpg" alt="Evernest landing page on a laptop" loading="lazy"></span></span><span><b>Evernest:</b>Website app/Dashboard</span></a><a href="savey.html" class="work-card e2-card"><span class="cbox"><span class="zoom"><img src="assets/nm2/card-savey.jpg" alt="Savey app in hand, with Indigo Design Award and GD USA 2026 winner badges" loading="lazy"></span></span><span><b>Savey:</b>Mobile App</span></a><a href="lacasamia.html" class="work-card e2-card"><span class="cbox"><span class="zoom"><img src="assets/nm2/card-lcm.jpg" alt="La Casa Mia interactive menu on a tablet" loading="lazy"></span></span><span><b>La Casa Mia:</b>Website/Interactive Menu</span></a></div>
+      </div>
+      <div class="say-row">
+        <a href="mailto:irene.kadir@gmail.com" class="outline-btn"><span class="m"><img src="assets/mail-lime.svg" alt=""></span>Say Hello!</a>
+        <a href="#top" class="round-btn back-top" aria-label="Back to top"><img src="assets/btn-back-to-top-ink.svg" alt=""></a>
+      </div>
+      <div class="legal">
+        <div class="separator" aria-hidden="true"><span class="line"><img src="assets/separator-line.svg" alt=""></span><span class="sq l"></span><span class="sq r"></span></div>
+        <div class="legal-row">
+          <p>© Irene Kadir 2026</p>
+          <div class="links"><a href="mailto:irene.kadir@gmail.com">Email</a><a href="https://www.linkedin.com/in/irene-k-4a3567102/" target="_blank" rel="noopener">Linkedin</a></div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const io = new IntersectionObserver(entries => entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    }), { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    const links = [...document.querySelectorAll('.e2-index a')];
+    const secs = links.map(a => document.querySelector(a.getAttribute('href')));
+    let lock = null, lockTimer;
+    links.forEach((a, i) => a.addEventListener('click', () => {
+      lock = i; links.forEach((l, j) => l.classList.toggle('on', j === i));
+      clearTimeout(lockTimer); lockTimer = setTimeout(() => { lock = null; }, 1500);
+    }));
+    addEventListener('scrollend', () => { if (lock !== null) { clearTimeout(lockTimer); lockTimer = setTimeout(() => { lock = null; }, 100); } });
+    const spy = () => {
+      if (lock !== null) return;
+      const line = innerHeight * 0.35;
+      let cur = 0;
+      secs.forEach((s, i) => { if (s.getBoundingClientRect().top <= line) cur = i; });
+      links.forEach((a, i) => a.classList.toggle('on', i === cur));
+    };
+    addEventListener('scroll', spy, { passive: true }); spy();
+
+    document.querySelector('.back-top').addEventListener('click', e => {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    });
+  </script>
+</body>
+</html>
