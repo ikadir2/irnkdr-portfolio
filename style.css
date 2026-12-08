@@ -847,3 +847,4 @@ button { font: inherit; background: none; border: 0; cursor: pointer; color: inh
 .nm .e2-stats.heard .card { background: #f6f1eb; }
 .nm .e2-stats.noticed2 .card { background: #f6e6e1; }
 .nm .e2-changed h2 { color: #201f29; }
+.nm .nm-note { font-style: italic; }
