@@ -848,3 +848,18 @@ button { font: inherit; background: none; border: 0; cursor: pointer; color: inh
 .nm .e2-stats.noticed2 .card { background: #f6e6e1; }
 .nm .e2-changed h2 { color: #201f29; }
 .nm .nm-note { font-style: italic; }
+
+/* Landing: dark hero; nav is dark over the hero, then matches the inner pages once it reaches the light area */
+.home-dark .hero { background: #201f29; }
+.home-dark .hero .name { color: #f9f9f9; }
+.nav { transition: background-color .3s var(--ease); }
+.nav .logo .ik, .nav .menu a.link { transition: color .3s var(--ease); }
+.nav .logo .corner img { transition: opacity .3s var(--ease); }
+.nav .logo .corner img.lime { opacity: 0; }
+.nav.dark { background: #201f29; }
+.nav.dark .logo .ik { color: #c4ff24; }
+.nav.dark .logo .corner img.lime { opacity: 1; }
+.nav.dark .logo .corner img:not(.lime) { opacity: 0; }
+.nav.dark .menu a.link { color: #9f9fb3; }
+.nav.dark .menu a.link.active { color: #f9f9f9; }
+.nav.dark .menu a.link:not(.active):hover { color: #f9f9f9; border-color: #f9f9f9; }

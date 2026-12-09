@@ -10,13 +10,13 @@
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body class="ink">
+<body class="ink home-dark">
 
-  <header class="nav" id="top">
+  <header class="nav dark" id="top">
     <div class="wrap">
       <a href="#top" class="logo" aria-label="Irene Kadir, home">
-        <span class="corner tl"><img src="assets/logo-corner-tl-ink.svg" alt=""></span>
-        <span class="corner br"><img src="assets/logo-corner-br-ink.svg" alt=""></span>
+        <span class="corner tl"><img src="assets/logo-corner-tl-ink.svg" alt=""><img class="lime" src="assets/logo-corner-tl-lime.svg" alt=""></span>
+        <span class="corner br"><img src="assets/logo-corner-br-ink.svg" alt=""><img class="lime" src="assets/logo-corner-br-lime.svg" alt=""></span>
         <span class="ik">ik</span>
       </a>
       <nav class="menu" aria-label="Main">
@@ -180,6 +180,11 @@
       if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
     }), { threshold: 0.15 });
     document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    // Nav stays dark over the hero, then switches to the light style
+    const nav = document.querySelector('.nav'), hero = document.querySelector('.hero');
+    const setNav = () => nav.classList.toggle('dark', hero.getBoundingClientRect().bottom > nav.offsetHeight);
+    addEventListener('scroll', setNav, { passive: true }); addEventListener('resize', setNav); setNav();
 
     // Back to top: smooth scroll to the very top of the page
     document.querySelector('.back-top').addEventListener('click', e => {
