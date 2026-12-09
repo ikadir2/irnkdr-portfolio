@@ -863,3 +863,4 @@ button { font: inherit; background: none; border: 0; cursor: pointer; color: inh
 .nav.dark .menu a.link { color: #9f9fb3; }
 .nav.dark .menu a.link.active { color: #f9f9f9; }
 .nav.dark .menu a.link:not(.active):hover { color: #f9f9f9; border-color: #f9f9f9; }
+.home-dark .hero .statement { color: #9f9fb3; }
