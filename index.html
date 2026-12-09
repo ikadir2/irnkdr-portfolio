@@ -10,9 +10,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body class="ink home-dark">
+<body class="ink">
 
-  <header class="nav dark" id="top">
+  <header class="nav" id="top">
     <div class="wrap">
       <a href="#top" class="logo" aria-label="Irene Kadir, home">
         <span class="corner tl"><img src="assets/logo-corner-tl-ink.svg" alt=""><img class="lime" src="assets/logo-corner-tl-lime.svg" alt=""></span>
@@ -186,9 +186,9 @@
     }), { threshold: 0.15 });
     document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
-    // Nav stays dark over the hero, then switches to the light style
-    const nav = document.querySelector('.nav'), hero = document.querySelector('.hero');
-    const setNav = () => nav.classList.toggle('dark', hero.getBoundingClientRect().bottom > nav.offsetHeight);
+    // Nav is light over the page and turns dark once the dark footer reaches it
+    const nav = document.querySelector('.nav'), hero = document.querySelector('.hero'), foot = document.querySelector('footer');
+    const setNav = () => nav.classList.toggle('dark', foot.getBoundingClientRect().top <= nav.offsetHeight);
     addEventListener('scroll', setNav, { passive: true }); addEventListener('resize', setNav); setNav();
 
     // Hero character: eyes follow the cursor; she changes pose over the name, the mail button and the area below the statement
