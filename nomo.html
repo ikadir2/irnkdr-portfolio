@@ -18,8 +18,8 @@
   <header class="nav" id="top">
     <div class="wrap">
       <a href="index.html" class="logo" aria-label="Irene Kadir, home">
-        <span class="corner tl"><img src="assets/logo-corner-tl-ink.svg" alt=""></span>
-        <span class="corner br"><img src="assets/logo-corner-br-ink.svg" alt=""></span>
+        <span class="corner tl"><img src="assets/logo-corner-tl-ink.svg" alt=""><img class="lime" src="assets/logo-corner-tl-lime.svg" alt=""></span>
+        <span class="corner br"><img src="assets/logo-corner-br-ink.svg" alt=""><img class="lime" src="assets/logo-corner-br-lime.svg" alt=""></span>
         <span class="ik">ik</span>
       </a>
       <nav class="menu" aria-label="Main">
@@ -194,6 +194,12 @@
       e.preventDefault();
       window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     });
+      // Nav turns dark once the dark footer reaches it
+    (() => {
+      const nav = document.querySelector('.nav'), foot = document.querySelector('footer');
+      const setNav = () => nav.classList.toggle('dark', foot.getBoundingClientRect().top <= nav.offsetHeight);
+      addEventListener('scroll', setNav, { passive: true }); addEventListener('resize', setNav); setNav();
+    })();
   </script>
 </body>
 </html>
