@@ -48,18 +48,18 @@ a { color: inherit; text-decoration: none; }
 
 /* ---------- Hero ---------- */
 .hero { position: relative; height: calc(842 * var(--s)); background: var(--night) url(assets/hero.jpg) center 20% / cover no-repeat; color: var(--paper); overflow: hidden; }
-.hero .wrap { position: relative; height: 100%; padding-top: calc(138 * var(--s)); }
-.hero .copy { width: calc(547 * var(--s)); }
+.hero .wrap { position: relative; height: 100%; padding-top: calc(203 * var(--s)); }
+.hero .copy { width: calc(509 * var(--s)); }
 .hero .eyebrow { color: var(--dim); font-weight: 500; font-size: calc(25 * var(--s)); line-height: calc(32 * var(--s)); letter-spacing: .04em; }
 .hero h1 { margin-top: calc(20 * var(--s)); font-weight: 700; font-size: calc(50 * var(--s)); line-height: calc(60 * var(--s)); color: var(--paper); }
 .hero .full-link {
-  display: inline-block; margin-top: calc(50 * var(--s));
+  display: inline-block; margin-top: calc(40 * var(--s));
   font-family: "Geist", system-ui, sans-serif; font-weight: 600;
   font-size: calc(20 * var(--s)); line-height: calc(30 * var(--s)); letter-spacing: calc(.66 * var(--s)); color: var(--accent);
 }
 .hero .full-link span { display: inline-block; transition: transform .3s var(--ease); }
 .hero .full-link:hover span { transform: translateX(calc(5 * var(--s))); }
-.hero .meta { position: absolute; left: var(--gutter); top: calc(609 * var(--s)); width: calc(547 * var(--s)); border-top: 1px solid var(--dim); padding-top: calc(30 * var(--s)); display: flex; justify-content: space-between; }
+.hero .meta { position: absolute; left: var(--gutter); top: calc(545 * var(--s)); width: calc(466 * var(--s)); border-top: 1px solid var(--dim); padding-top: calc(30 * var(--s)); display: flex; justify-content: space-between; }
 .hero .meta dt { color: var(--dim); font-weight: 500; font-size: calc(16 * var(--s)); line-height: calc(24 * var(--s)); letter-spacing: .04em; padding-bottom: calc(8 * var(--s)); }
 .hero .meta dd { color: var(--paper); font-size: calc(18 * var(--s)); line-height: calc(28 * var(--s)); letter-spacing: .04em; }
 
@@ -141,3 +141,6 @@ a { color: inherit; text-decoration: none; }
   .reveal { opacity: 1; transform: none; transition: none; }
   * { transition-duration: .01s !important; }
 }
+
+/* Hero meta: fixed columns from Figma (Role 165, Platform 114, Year 53, 67 apart) */
+.hero .meta { display: grid; grid-template-columns: calc(165 * var(--s)) calc(114 * var(--s)) auto; column-gap: calc(67 * var(--s)); justify-content: start; }
