@@ -97,9 +97,9 @@ a { color: inherit; text-decoration: none; }
 }
 .cta a:hover { transform: translateY(calc(-3 * var(--s))); }
 .cta .solid { background: var(--accent); color: var(--paper); }
-.cta .solid:hover { background: #c9573a; border-color: #c9573a; }
+.cta .solid:hover { background: var(--ink); border-color: var(--ink); }
 .cta .ghost { color: var(--accent); }
-.cta .ghost:hover { color: #c9573a; border-color: #c9573a; }
+.cta .ghost:hover { color: var(--ink); border-color: var(--ink); }
 
 /* ---------- Footer ---------- */
 .footer { background: var(--night); color: var(--paper); padding-block: calc(100 * var(--s)); }
